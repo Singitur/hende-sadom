@@ -595,7 +595,7 @@
     "word": "Ãar, Arãa",
     "lang": "hoc",
     "origin": "n",
-    "kajion": "/Ãar, arãa/",
+    "kajion": "/ãar/",
     "ety": "( Mun. arãṛa)",
     "fone": "AR",
     "definition": "yoke; to yoke; refl. to attach oneself to the yoke (instead of cattle, e.g. as is done on the occasion of bringing a stone to be put on the grave of a dead person).",
@@ -31508,7 +31508,7 @@
     "kajion": "/Hoɲaʔt̚ Oe/",
     "ety": "(unaivailable)",
     "fone": "HONJAT, HONQT",
-    "definition": "same as honoyad oe, q.v."
+    "definition": "same as honoyat́ oe, q.v."
   },
   {
     "word": "honḍa",
@@ -54904,7 +54904,7 @@
     "kajion": "/oenɖa-poenɖa/",
     "ety": "(unaivailable)",
     "fone": "OENDA, OENDQ",
-    "definition": "a term used in prayers to spirits, meaning uncertain (prob. same as chenṭa- benṭa, harassing or õa-kurkur"
+    "definition": "a term used in prayers to spirits, meaning uncertain (prob. same as cenṭa-benṭa, harassing or õa-kurkur"
   },
   {
     "word": "oeoḱ",
@@ -56533,11 +56533,11 @@
     "definition": "a kind of shrub and creeper of the jungle; prob. Combretum decandrum, Roxb., Combretaceae, Ε.Μ., Β.62/4, H.62/5/1",
     "subwords": [
       {
-        "subword": "*palandu cidu",
+        "subword": "*palanḍu cidu",
         "sub_definition": "a kind of caterpillar which feeds esp. on the palandu shrub. It is green and as long and fat as a finger. There is a popular belief that these turn into fishes"
       },
       {
-        "subword": "*palandu sum",
+        "subword": "*palanḍu sum",
         "sub_definition": "a parasite which forms on the palanḍu shrub"
       }
     ]
@@ -78920,7 +78920,7 @@
     "definition": "of a fruit, still raw and inedible (not yet bada, 'partially ripe'). sometimes used in the term berel-totot́"
   },
   {
-    "word": "ṭõya oe",
+    "word": "Ṭõya oe",
     "lang": "hoc",
     "origin": "n",
     "kajion": "/ʈõya/",
@@ -78938,11 +78938,11 @@
     "definition": "to wave in the breeze, e.g. clothes hung up or carried spread out so that they can dry"
   },
   {
-    "word": "tú",
+    "word": "tuu",
     "lang": "hoc",
     "origin": "n",
     "kajion": "/t̪uː/",
-    "ety": "(unaivailable)",
+    "ety": "(Mun. tuṛu, tuṛ)",
     "fone": "TU",
     "definition": "of e.g. a bee or scorpion, to sting",
     "subwords": [
@@ -78957,11 +78957,11 @@
     ]
   },
   {
-    "word": "tú",
+    "word": "Tuu",
     "lang": "hoc",
     "origin": "n",
     "kajion": "/t̪uː/",
-    "ety": "(unaivailable)",
+    "ety": "(Mun. tuṛu)",
     "fone": "TU",
     "definition": "a squirrel having whitish and dark stripes"
   },
@@ -83909,7 +83909,7 @@
     "definition": "to dodge; to set aside; to avoid; to miss [REV]"
   },
   {
-    "word": "Owć",
+    "word": "Owć", 
     "lang": "hoc",
     "origin": "n",
     "kajion": "/oa?e/",
@@ -84202,7 +84202,7 @@
     "origin": "n",
     "kajion": "/ipilhit́/",
     "ety": "Ipil + hit́",
-    "fone": "IAR",
+    "fone": "IPILHIT",
     "definition": "Astrology. [NEO]"
   },
   {
