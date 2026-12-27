@@ -6665,7 +6665,7 @@
     "kajion": "/baʔt̚/",
     "ety": "(unaivailable)",
     "fone": "BAT, BAT",
-    "definition": "certainly, by all means; to demand (e.g. of a girl before going for her marriage, to hold on to the feet of a relative until she is given a going-away gift); of a dewa, etc. to put a curse on someone; refl. baden to put a curse on oneself, e.g. goćoḱkań menteć bat́entana, 'She curses herself to die'.",
+    "definition": "certainly, by all means; to demand (e.g. of a girl before going for her marriage, to hold on to the feet of a relative until she is given a going-away gift); of a Deõa, etc. to put a curse on someone; refl. bat́en to put a curse on oneself, e.g. goćoḱkań menteć bat́en tana, 'She curses herself to die'.",
     "subwords": [
       {
         "subword": "*bat́-bapat́",
@@ -6691,10 +6691,10 @@
     "definition": "the cries of many goats or sheep."
   },
   {
-    "word": "bat, bato",
+    "word": "bát, báto",
     "lang": "hoc",
     "origin": "n",
-    "kajion": "/bat̪, bat̪o/",
+    "kajion": "/bát̪, bát̪o/",
     "ety": "(unaivailable)",
     "fone": "BAT, BAT",
     "definition": "rheumatism."
@@ -6736,7 +6736,7 @@
     "definition": "a grasshopper.",
     "subwords": [
       {
-        "subword": "*baṭa-somsō:rko",
+        "subword": "*baṭa-somsort́ko",
         "sub_definition": "a collective noun for grasshoppers."
       }
     ]
@@ -6827,7 +6827,7 @@
     "lang": "hoc",
     "origin": "n",
     "kajion": "/baʔt̚t͡ɕom/",
-    "ety": "(unaivailable)",
+    "ety": "Sat. backom",
     "fone": "BATCHOM, BATCOM",
     "definition": "sabai grass, used to make ropes for beds, etc. Pollinidium angustifolium, Gramineae, B.139/34, H.139/61/1.",
     "subwords": [
@@ -6914,7 +6914,7 @@
     "lang": "hoc",
     "origin": "n",
     "kajion": "/bat̪il, bat̪i:ʔl/",
-    "ety": "(unaivailable)",
+    "ety": "Sat. bhạtkạm, bhạtkić, bhạte̠ć",
     "fone": "BATIL, BATIL",
     "definition": "a word (not translatable in a uniform way) put after a word or phrase to which the main subject is compared, usually unfavorably, indicating that the subject would prefer the action to which batil is attached than that to which it is compared, e.g. achaa do ka rãasaoḱa, kakô her dae yan redo roa batilkô roaèa. 'They do not like to sow in water; if they have not been able to sow, they would rather transplant (they would prefer to transplant); Sometimes used after a noun or pronoun, e.g. ać alom emaića, am batil jomè me, 'Do not give it to him, rather you eat it'."
   },
@@ -19801,15 +19801,6 @@
     ]
   },
   {
-    "word": "doni",
-    "lang": "hoc",
-    "origin": "n",
-    "kajion": "/d̪oni/",
-    "ety": "(unaivailable)",
-    "fone": "DONI",
-    "definition": "rich (sometimes heard in songs, from Hindi 'dhani')"
-  },
-  {
     "word": "ḍonka",
     "lang": "hoc",
     "origin": "n",
@@ -20295,16 +20286,16 @@
     "definition": "the sound of drums, esp. of the dama"
   },
   {
-    "word": "düć",
+    "word": "dũuć",
     "lang": "hoc",
     "origin": "n",
     "kajion": "/d̪üć/",
-    "ety": "(unaivailable)",
+    "ety": "Sat. dũṛũć",
     "fone": "DUC, DU",
     "definition": "to slant or tilt to the side, e.g. of a vessel slanting at an angle inbo",
     "subwords": [
       {
-        "subword": "*düć Singi",
+        "subword": "*dũuć Singi",
         "sub_definition": "about 1:00 P.M. (when the sun starts to slant from being directly above) having a"
       }
     ]
@@ -20332,7 +20323,7 @@
     "lang": "hoc",
     "origin": "n",
     "kajion": "/d̪ud̪lum, d̪ud̪ulum/",
-    "ety": "(unaivailable)",
+    "ety": "Mun. Dudmul",
     "fone": "DUDLUM",
     "definition": "a pigeon"
   },
@@ -84314,6 +84305,15 @@
     "definition": "Gram. Conjunction. [NEO]"
    },
    {
+    "word": "Nepet́",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/nepet́/",
+    "ety": "Net́ + -ꝑ-",
+    "fone": "NEPET",
+    "definition": "War, fighting. [NEO]"
+   },
+   {
     "word": "teṉebaḱ",
     "lang": "hoc",
     "origin": "n",
@@ -84321,6 +84321,105 @@
     "ety": "tenaḱ + -ṉ-",
     "fone": "TENEBAK, TENQBQ",
     "definition": "an opportunity. «Kuliiyań mente honaṅ, kań tenebaḱ yna.» I intended to ask him, but couldn't get the opportunity."
+  },
+   {
+    "word": "Isiaa",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/isiá/",
+    "ety": "Mun. isiaṛa",
+    "fone": "ISIA",
+    "definition": "gall bladder. [ADD]"
+  },
+   {
+    "word": "Haraseet́",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/harasét́/",
+    "ety": "hara + seet́",
+    "fone": "HARASEET",
+    "definition": "the youth. [NEO]"
+  },
+   {
+    "word": "Asulkubu",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/asulkubu/",
+    "ety": "asul + kubu",
+    "fone": "ASULKUBU",
+    "definition": "malnourishment. «Nen Hon doć asulkubu akana» This child is malnourished. [NEO]"
+  },
+   {
+    "word": "Banal",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/banal/",
+    "ety": "bal + -ṉ-",
+    "fone": "BANAL",
+    "definition": "pictures, images. «Nel iriń me amaḱ Banal.» Let me see your drawing. [NEO]"
+  },
+   {
+    "word": "Nirnet́",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/nirnet́/",
+    "ety": "nir + net́",
+    "fone": "NIRNET́",
+    "definition": "videos, movies, motion pictures. «Maraṅ Daṕka re Nirnet́'ko uduṕ let́a.» They displayed a movie on a big screen. [NEO]"
+  },
+   {
+    "word": "ẽećsit́",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/ẽećsit́/",
+    "ety": "ẽeć + sit́",
+    "fone": "ECSIT́",
+    "definition": "Tech. to delete. [NEO]"
+  },
+   {
+    "word": "Taeduṕ",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/taeduṕ/",
+    "ety": "tae + duṕ",
+    "fone": "TAEDUP",
+    "definition": "Tech. location. [NEO]"
+  },
+   {
+    "word": "olt́sakam",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/olt́sakam/",
+    "ety": "olt́ + Sakam",
+    "fone": "OLSAKAM",
+    "definition": "Tech. to log out, to sign out. [NEO]"
+  },
+   {
+    "word": "bolosakam",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/bolosakam/",
+    "ety": "bolo + Sakam",
+    "fone": "BOLOSAKAM",
+    "definition": "Tech. to log in, to sign in. [NEO]"
+  },
+   {
+    "word": "raabor",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/raabor/",
+    "ety": "raa + bor",
+    "fone": "RAABOR",
+    "definition": "v. to analyse. n. analysis [NEO]"
+  },
+   {
+    "word": "Nelsẽa",
+    "lang": "hoc",
+    "origin": "n",
+    "kajion": "/nelsẽa/",
+    "ety": "nel + Sẽa",
+    "fone": "NELSEA",
+    "definition": "philosophy. [NEO]"
   },
   {
     "word": "Huṭer Bah",
